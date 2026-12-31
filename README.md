@@ -2,7 +2,7 @@
 
 **AlgoVision** is an interactive platform to explore, understand, and visualize the inner workings of popular algorithms. Whether you're a student, educator, or tech enthusiast, AlgoVision makes learning algorithms engaging, intuitive, and visual.
 
-![AlgoVision Screenshot](https://raw.githubusercontent.com/ShubhrajitBiswas/AlgoVision/main/src/assets/homepage.png)
+![AlgoVision Screenshot](./src/assets/homepage.png)
 
 ---
 
@@ -50,7 +50,7 @@ AlgoVision/
 
 1. **Clone the repository:**
    ```sh
-   git clone https://github.com/your-username/AlgoVision.git
+   git clone https://github.com/amanbsrepo/AlgoVision.git
    cd AlgoVision
    ```
 
@@ -135,7 +135,7 @@ Contributions are welcome! Please open an issue or submit a pull request.
 ## 🙏 Acknowledgements
 
 - Inspired by classic algorithm visualizer tools.
-- Built with ❤️ by [Shubhrajit Biswas](https://github.com/ShubhrajitBiswas).
+- Built with ❤️ by [Aman B](https://github.com/amanbsrepo).
 
 ---
 

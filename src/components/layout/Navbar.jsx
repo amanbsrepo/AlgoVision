@@ -20,7 +20,7 @@ const Navbar = ({ onOpenAbout }) => {
       id: "github",
       title: "GitHub",
       external: true,
-      path: "https://github.com/ShubhrajitBiswas/AlgoVision"
+      path: "https://github.com/amanbsrepo/AlgoVision"
     }
   ];
 
